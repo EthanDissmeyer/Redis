@@ -1,0 +1,14 @@
+C:\Users\user\Redis\bin\Debug\net10.0\Redis.exe
+C:\Users\user\Redis\bin\Debug\net10.0\Redis.deps.json
+C:\Users\user\Redis\bin\Debug\net10.0\Redis.runtimeconfig.json
+C:\Users\user\Redis\bin\Debug\net10.0\Redis.dll
+C:\Users\user\Redis\bin\Debug\net10.0\Redis.pdb
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.AssemblyInfoInputs.cache
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.AssemblyInfo.cs
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.csproj.CoreCompileInputs.cache
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.dll
+C:\Users\user\Redis\obj\Debug\net10.0\refint\Redis.dll
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.pdb
+C:\Users\user\Redis\obj\Debug\net10.0\Redis.genruntimeconfig.cache
+C:\Users\user\Redis\obj\Debug\net10.0\ref\Redis.dll
